@@ -5,7 +5,7 @@ import { Github, Linkedin, Mail, GraduationCap, Award, Calendar } from 'lucide-r
 const About = () => {
   const socialLinks = [
     { icon: Github, href: 'https://github.com/kalyanram81799', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://linkedin.com/in/kalyanram', label: 'LinkedIn' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/kalyanram-ayinabathina-049149310', label: 'LinkedIn' },
     { icon: Mail, href: 'mailto:kalyan799ram@gmail.com', label: 'Email' },
   ];
 
